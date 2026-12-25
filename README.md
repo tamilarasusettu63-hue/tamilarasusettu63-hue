@@ -1,7 +1,7 @@
 <!-- ==================== DRACULA HEADER BANNER ==================== -->
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:282A36,50:44475A,100:BD93F9&height=210&section=header&text=Tamilarasu%20S&fontSize=54&fontColor=F8F8F2&fontAlignY=38&desc=AI%20%26%20Data%20Science%20%E2%80%A2%20Data%20Analytics%20%E2%80%A2%20Python%20Developer&descSize=18&descColor=FF79C6&descAlignY=58&animation=fadeIn" alt="Tamilarasu S Banner"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:282A36,50:44475A,100:BD93F9&height=210&section=header&text=Tamilarasu%20S&fontSize=54&fontColor=F8F8F2&fontAlignY=38&desc=AI%20and%20Data%20Science%20%E2%80%A2%20Data%20Analytics%20%E2%80%A2%20Python%20Developer&descSize=18&descAlignY=58&animation=fadeIn" alt="Tamilarasu S Banner"/>
 
 <!-- Typing SVG -->
 <a href="https://github.com/tamilarasusettu63-hue">
