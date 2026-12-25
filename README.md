@@ -1,7 +1,7 @@
-<!-- ==================== DRACULA HEADER BANNER ==================== -->
+### 🐍 Contribution Snake
 <div align="center">
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:282A36,50:44475A,100:BD93F9&height=210&section=header&text=Tamilarasu%20S&fontSize=54&fontColor=F8F8F2&fontAlignY=38&desc=AI%20and%20Data%20Science%20%E2%80%A2%20Data%20Analytics%20%E2%80%A2%20Python%20Developer&descSize=18&descAlignY=58&animation=fadeIn" alt="Tamilarasu S Banner"/>
+  <img src="https://raw.githubusercontent.com/tamilarasusettu63-hue/tamilarasusettu63-hue/output/github-contribution-grid-snake-dracula.svg" alt="Contribution Snake Animation"/>
+</div>
 
 <!-- Typing SVG -->
 <a href="https://github.com/tamilarasusettu63-hue">
