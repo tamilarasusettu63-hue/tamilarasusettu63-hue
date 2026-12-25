@@ -1,4 +1,4 @@
-### 🐍 Contribution Snake
+### TAMILARASU S
 <div align="center">
   <img src="https://raw.githubusercontent.com/tamilarasusettu63-hue/tamilarasusettu63-hue/output/github-contribution-grid-snake-dracula.svg" alt="Contribution Snake Animation"/>
 </div>
@@ -32,18 +32,18 @@
 ### 👨‍💻 About Me
 
 ```yaml
-name: Tamilarasu S
-location: Coimbatore, Tamil Nadu, India
-education: B.Tech Artificial Intelligence & Data Science (2024 - 2028)
-college: V.S.B College of Engineering Technical Campus
-focus:
+Name: Tamilarasu S
+Location: Coimbatore, Tamil Nadu, India
+Education: B.Tech Artificial Intelligence & Data Science (2024 - 2028)
+College: V.S.B College of Engineering Technical Campus
+Focus:
   - Data Analytics & Business Intelligence
   - Real-World Client Problem Case Studies
   - Machine Learning & Data Pipelines
-currently_exploring:
+Currently_exploring:
   - End-to-End Analytics Projects & Executive Dashboards
   - Forecasting & Predictive Modeling with Python
-open_to: Internships & Entry-Level Data / AI Roles
+Open_to: Internships & Entry-Level Data / AI Roles
 ```
 
 ---
