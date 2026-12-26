@@ -1,85 +1,82 @@
-### TAMILARASU S
+<!-- ==================== DRACULA V2 HERO SECTION ==================== -->
 <div align="center">
-  <img src="https://raw.githubusercontent.com/tamilarasusettu63-hue/tamilarasusettu63-hue/output/github-contribution-grid-snake-dracula.svg" alt="Contribution Snake Animation"/>
-</div>
 
-<!-- Typing SVG -->
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1E1F29,40:44475A,75:6272A4,100:BD93F9&height=230&section=header&text=Tamilarasu%20S&fontSize=58&fontColor=F8F8F2&fontAlignY=38&desc=AI%20%7C%20Data%20Science%20%7C%20Analytics%20%7C%20Python&descSize=20&descAlignY=60&animation=fadeIn" alt="Tamilarasu S Banner"/>
+
+<br/>
+
+<!-- Animated Typing Intro -->
 <a href="https://github.com/tamilarasusettu63-hue">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=BD93F9&center=true&vCenter=true&width=700&lines=Hi%20there!%20I'm%20Tamilarasu%20S%20%F0%9F%91%8B;B.Tech%20AI%20%26%20Data%20Science%20Student;Turning%20Raw%20Data%20into%20Business%20Insights;Python%20%E2%80%A2%20SQL%20%E2%80%A2%20Dashboards%20%E2%80%A2%20Machine%20Learning" alt="Typing SVG"/>
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=21&duration=2800&pause=900&color=FF79C6&center=true&vCenter=true&width=640&height=45&lines=Hi%2C+I'm+Tamilarasu+S+%F0%9F%91%8B;B.Tech+AI+%26+Data+Science+%40+VSB+College;Turning+Raw+Data+Into+Real+Business+Impact;Python+%E2%80%A2+SQL+%E2%80%A2+Dashboards+%E2%80%A2+Machine+Learning" alt="Typing SVG"/>
 </a>
 
 <br/>
 
-<!-- Quick Status Badges -->
-<img src="https://visitor-badge.laobi.icu/badge?page_id=tamilarasusettu63-hue.tamilarasusettu63-hue&left_color=282A36&right_color=BD93F9&left_text=Profile%20Views" alt="Profile Views"/>
+<!-- Centered Action Badges -->
+<img src="https://visitor-badge.laobi.icu/badge?page_id=tamilarasusettu63-hue.tamilarasusettu63-hue&left_color=1E1F29&right_color=BD93F9&left_text=Views" alt="Profile Views"/>
 &nbsp;
 <a href="https://github.com/tamilarasusettu63-hue?tab=repositories">
-  <img src="https://img.shields.io/badge/Public%20Repos-79+-FF79C6?style=flat&labelColor=282A36&logo=github&logoColor=F8F8F2" alt="Public Repos"/>
+  <img src="https://img.shields.io/badge/Repos-79+-FF79C6?style=flat&labelColor=1E1F29&logo=github&logoColor=F8F8F2" alt="Public Repos"/>
 </a>
 &nbsp;
 <a href="mailto:tamilarasusettu63@gmail.com">
-  <img src="https://img.shields.io/badge/Email-Let's%20Connect-8BE9FD?style=flat&labelColor=282A36&logo=gmail&logoColor=F8F8F2" alt="Email"/>
+  <img src="https://img.shields.io/badge/Email-Contact-8BE9FD?style=flat&labelColor=1E1F29&logo=gmail&logoColor=F8F8F2" alt="Email"/>
 </a>
 &nbsp;
 <a href="https://www.linkedin.com/in/tamilarasu-s-2922a1332/">
-  <img src="https://img.shields.io/badge/LinkedIn-Connect-50FA7B?style=flat&labelColor=282A36&logo=linkedin&logoColor=F8F8F2" alt="LinkedIn"/>
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-50FA7B?style=flat&labelColor=1E1F29&logo=linkedin&logoColor=F8F8F2" alt="LinkedIn"/>
 </a>
 
 </div>
 
----
+<br/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:1E1F29,50:BD93F9,100:1E1F29&height=3" alt="Divider"/>
+<br/>
 
-### 👨‍💻 About Me
+<!-- ==================== ABOUT ME ==================== -->
+<h2 align="center">👨‍💻 About Me</h2>
 
 ```yaml
-Name: Tamilarasu S
-Location: Coimbatore, Tamil Nadu, India
-Education: B.Tech Artificial Intelligence & Data Science (2024 - 2028)
-College: V.S.B College of Engineering Technical Campus
-Focus:
-  - Data Analytics & Business Intelligence
+name: Tamilarasu S
+location: Coimbatore, Tamil Nadu, India
+education: B.Tech Artificial Intelligence & Data Science (2024 - 2028)
+college: V.S.B College of Engineering Technical Campus
+focus:
+  - Data Analytics & Executive Dashboards
   - Real-World Client Problem Case Studies
   - Machine Learning & Data Pipelines
-Currently_exploring:
-  - End-to-End Analytics Projects & Executive Dashboards
-  - Forecasting & Predictive Modeling with Python
-Open_to: Internships & Entry-Level Data / AI Roles
+open_to: Internships & Entry-Level Data / AI Roles
 ```
 
----
+<br/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:1E1F29,50:FF79C6,100:1E1F29&height=3" alt="Divider"/>
+<br/>
 
-### 🛠️ Tech Stack & Tools
+<!-- ==================== TECH STACK ==================== -->
+<h2 align="center">⚡ Tech Stack & Tools</h2>
 
 <div align="center">
 
-**Languages & Databases**
+<a href="https://skillicons.dev">
+  <img src="https://skillicons.dev/icons?i=python,postgres,mysql,java,c,html,css,sklearn,git,github,vscode&theme=dark&perline=11" alt="Tech Icons"/>
+</a>
 
-![Python](https://img.shields.io/badge/Python-282A36?style=for-the-badge&logo=python&logoColor=BD93F9)
-![SQL](https://img.shields.io/badge/SQL-282A36?style=for-the-badge&logo=postgresql&logoColor=8BE9FD)
-![Java](https://img.shields.io/badge/Java-282A36?style=for-the-badge&logo=openjdk&logoColor=FF79C6)
-![C](https://img.shields.io/badge/C-282A36?style=for-the-badge&logo=c&logoColor=50FA7B)
+<br/><br/>
 
-**Data Analytics & Machine Learning**
-
-![Pandas](https://img.shields.io/badge/Pandas-282A36?style=for-the-badge&logo=pandas&logoColor=BD93F9)
-![NumPy](https://img.shields.io/badge/NumPy-282A36?style=for-the-badge&logo=numpy&logoColor=8BE9FD)
-![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-282A36?style=for-the-badge&logo=scikitlearn&logoColor=FF79C6)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-282A36?style=for-the-badge&logo=plotly&logoColor=50FA7B)
-![Excel](https://img.shields.io/badge/Excel-282A36?style=for-the-badge&logo=microsoftexcel&logoColor=50FA7B)
-
-**Web & Developer Tools**
-
-![HTML5](https://img.shields.io/badge/HTML5-282A36?style=for-the-badge&logo=html5&logoColor=FF79C6)
-![CSS3](https://img.shields.io/badge/CSS3-282A36?style=for-the-badge&logo=css3&logoColor=8BE9FD)
-![Git](https://img.shields.io/badge/Git-282A36?style=for-the-badge&logo=git&logoColor=FF79C6)
-![VS Code](https://img.shields.io/badge/VS%20Code-282A36?style=for-the-badge&logo=visualstudiocode&logoColor=BD93F9)
-![Canva](https://img.shields.io/badge/Canva-282A36?style=for-the-badge&logo=canva&logoColor=8BE9FD)
+![Pandas](https://img.shields.io/badge/Pandas-1E1F29?style=for-the-badge&logo=pandas&logoColor=BD93F9)
+![NumPy](https://img.shields.io/badge/NumPy-1E1F29?style=for-the-badge&logo=numpy&logoColor=8BE9FD)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-1E1F29?style=for-the-badge&logo=plotly&logoColor=FF79C6)
+![Excel](https://img.shields.io/badge/Excel-1E1F29?style=for-the-badge&logo=microsoftexcel&logoColor=50FA7B)
+![Canva](https://img.shields.io/badge/Canva-1E1F29?style=for-the-badge&logo=canva&logoColor=8BE9FD)
 
 </div>
 
----
+<br/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:1E1F29,50:8BE9FD,100:1E1F29&height=3" alt="Divider"/>
+<br/>
 
-### 🚀 Featured Projects
+<!-- ==================== FEATURED PROJECTS ==================== -->
+<h2 align="center">🚀 Featured Projects</h2>
 
 <div align="center">
 
@@ -87,24 +84,24 @@ Open_to: Internships & Entry-Level Data / AI Roles
   <tr>
     <td>
       <a href="https://github.com/tamilarasusettu63-hue/Analyst-portfolio">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=tamilarasusettu63-hue&repo=Analyst-portfolio&theme=dracula&hide_border=true" alt="Analyst-portfolio"/>
+        <img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=tamilarasusettu63-hue&repo=Analyst-portfolio&theme=dracula&bg_color=1E1F29&title_color=BD93F9&icon_color=FF79C6&hide_border=true" alt="Analyst-portfolio"/>
       </a>
     </td>
     <td>
       <a href="https://github.com/tamilarasusettu63-hue/Executive-dashboard">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=tamilarasusettu63-hue&repo=Executive-dashboard&theme=dracula&hide_border=true" alt="Executive-dashboard"/>
+        <img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=tamilarasusettu63-hue&repo=Executive-dashboard&theme=dracula&bg_color=1E1F29&title_color=BD93F9&icon_color=FF79C6&hide_border=true" alt="Executive-dashboard"/>
       </a>
     </td>
   </tr>
   <tr>
     <td>
       <a href="https://github.com/tamilarasusettu63-hue/Churn-analysis">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=tamilarasusettu63-hue&repo=Churn-analysis&theme=dracula&hide_border=true" alt="Churn-analysis"/>
+        <img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=tamilarasusettu63-hue&repo=Churn-analysis&theme=dracula&bg_color=1E1F29&title_color=BD93F9&icon_color=FF79C6&hide_border=true" alt="Churn-analysis"/>
       </a>
     </td>
     <td>
       <a href="https://github.com/tamilarasusettu63-hue/Data-pipeline-to-a-warehouse">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=tamilarasusettu63-hue&repo=Data-pipeline-to-a-warehouse&theme=dracula&hide_border=true" alt="Data-pipeline-to-a-warehouse"/>
+        <img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=tamilarasusettu63-hue&repo=Data-pipeline-to-a-warehouse&theme=dracula&bg_color=1E1F29&title_color=BD93F9&icon_color=FF79C6&hide_border=true" alt="Data-pipeline-to-a-warehouse"/>
       </a>
     </td>
   </tr>
@@ -112,7 +109,9 @@ Open_to: Internships & Entry-Level Data / AI Roles
 
 </div>
 
-#### 💼 Real-World Client Case Studies
+<br/>
+
+<h3 align="center">💼 Real-World Client Case Studies</h3>
 
 | Project | Focus Area |
 | :--- | :--- |
@@ -123,36 +122,46 @@ Open_to: Internships & Entry-Level Data / AI Roles
 | [🚚 Supply Chain Analysis](https://github.com/tamilarasusettu63-hue/Supply-chain-analysis) | Operations performance & bottleneck diagnostics |
 | [🛡️ Automated Data Quality Checks](https://github.com/tamilarasusettu63-hue/Automated-data-quality-checks) | Validation workflows for reliable analytics |
 
----
+<br/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:1E1F29,50:50FA7B,100:1E1F29&height=3" alt="Divider"/>
+<br/>
 
-### 📊 GitHub Analytics
+<!-- ==================== GITHUB ANALYTICS ==================== -->
+<h2 align="center">📊 GitHub Analytics</h2>
 
 <div align="center">
 
-<img height="175em" src="https://github-readme-stats.vercel.app/api?username=tamilarasusettu63-hue&show_icons=true&theme=dracula&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub Stats"/>
-&nbsp;
-<img height="175em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=tamilarasusettu63-hue&layout=compact&theme=dracula&hide_border=true&langs_count=6" alt="Top Languages"/>
+<img width="96%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=tamilarasusettu63-hue&theme=dracula" alt="Profile Summary Graph"/>
 
 <br/><br/>
 
-<img src="https://streak-stats.demolab.com/?user=tamilarasusettu63-hue&theme=dracula&hide_border=true&border_radius=8" alt="GitHub Streak"/>
+<img height="175em" src="https://github-readme-stats-fast.vercel.app/api?username=tamilarasusettu63-hue&show_icons=true&theme=dracula&bg_color=1E1F29&title_color=BD93F9&icon_color=FF79C6&text_color=F8F8F2&hide_border=true&border_radius=12&include_all_commits=true&count_private=true" alt="GitHub Stats"/>
+&nbsp;
+<img height="175em" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=tamilarasusettu63-hue&layout=compact&theme=dracula&bg_color=1E1F29&title_color=BD93F9&text_color=F8F8F2&hide_border=true&border_radius=12&langs_count=6" alt="Top Languages"/>
+
+<br/><br/>
+
+<img src="https://streak-stats.demolab.com/?user=tamilarasusettu63-hue&theme=dracula&hide_border=true&border_radius=12&background=1E1F29&ring=BD93F9&fire=FF79C6&currStreakLabel=8BE9FD" alt="GitHub Streak"/>
 
 </div>
 
-<!-- ==================== CONTRIBUTION SNAKE ====================
-Run the "Generate Dracula Contribution Snake" GitHub Action once,
-then remove these comment tags to display your animated snake graph!
+<br/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:1E1F29,50:BD93F9,100:1E1F29&height=3" alt="Divider"/>
+<br/>
 
-### 🐍 Contribution Snake
+<!-- ==================== CONTRIBUTION SNAKE ==================== -->
+<h2 align="center">🐍 Contribution Snake</h2>
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/tamilarasusettu63-hue/tamilarasusettu63-hue/output/github-contribution-grid-snake-dracula.svg" alt="Contribution Snake Animation"/>
+  <img width="96%" src="https://raw.githubusercontent.com/tamilarasusettu63-hue/tamilarasusettu63-hue/output/github-contribution-grid-snake-dracula.svg" alt="Contribution Snake Animation"/>
 </div>
--->
 
----
+<br/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:1E1F29,50:FF79C6,100:1E1F29&height=3" alt="Divider"/>
+<br/>
 
-### 🎓 Experience & Certifications
+<!-- ==================== EXPERIENCE & CERTIFICATIONS ==================== -->
+<h2 align="center">🎓 Experience & Certifications</h2>
 
 - **Virtual Internships (Forage):** Data Analytics & Data Science — data cleaning, visualization, trend analysis, and ML fundamentals.
 - **Certifications:**
@@ -163,29 +172,33 @@ then remove these comment tags to display your animated snake graph!
   - *Python Basics* — Skillsoft
   - *Software Development* & *Marketing Professional* — The Digital Adda
 
----
+<br/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:1E1F29,50:8BE9FD,100:1E1F29&height=3" alt="Divider"/>
+<br/>
 
-### 📬 Connect With Me
-
+<!-- ==================== QUOTE & CONNECT ==================== -->
 <div align="center">
 
+<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dracula" alt="Dev Quote"/>
+
+<br/><br/>
+
+<h2>📬 Let's Connect</h2>
+
 <a href="mailto:tamilarasusettu63@gmail.com">
-  <img src="https://img.shields.io/badge/Email-tamilarasusettu63%40gmail.com-282A36?style=for-the-badge&logo=gmail&logoColor=FF79C6" alt="Gmail"/>
+  <img src="https://img.shields.io/badge/Email-tamilarasusettu63%40gmail.com-1E1F29?style=for-the-badge&logo=gmail&logoColor=FF79C6" alt="Gmail"/>
 </a>
 &nbsp;
 <a href="https://github.com/tamilarasusettu63-hue">
-  <img src="https://img.shields.io/badge/GitHub-tamilarasusettu63--hue-282A36?style=for-the-badge&logo=github&logoColor=BD93F9" alt="GitHub"/>
+  <img src="https://img.shields.io/badge/GitHub-tamilarasusettu63--hue-1E1F29?style=for-the-badge&logo=github&logoColor=BD93F9" alt="GitHub"/>
 </a>
-
 &nbsp;
 <a href="https://www.linkedin.com/in/tamilarasu-s-2922a1332/">
-  <img src="https://img.shields.io/badge/LinkedIn-Tamilarasu%20S-282A36?style=for-the-badge&logo=linkedin&logoColor=8BE9FD" alt="LinkedIn"/>
+  <img src="https://img.shields.io/badge/LinkedIn-Tamilarasu%20S-1E1F29?style=for-the-badge&logo=linkedin&logoColor=8BE9FD" alt="LinkedIn"/>
 </a>
 
 <br/><br/>
 
-*"Data speaks loudly when you ask the right questions."*
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:BD93F9,50:44475A,100:282A36&height=120&section=footer" alt="Dracula Footer"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:BD93F9,50:44475A,100:1E1F29&height=120&section=footer" alt="Dracula Footer"/>
 
 </div>
