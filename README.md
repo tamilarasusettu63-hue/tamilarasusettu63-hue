@@ -37,15 +37,15 @@
 <h2 align="center">👨‍💻 About Me</h2>
 
 ```yaml
-name: Tamilarasu S
-location: Coimbatore, Tamil Nadu, India
-education: B.Tech Artificial Intelligence & Data Science (2024 - 2028)
-college: V.S.B College of Engineering Technical Campus
-focus:
+Name: Tamilarasu S
+Location: Coimbatore, Tamil Nadu, India
+Education: B.Tech Artificial Intelligence & Data Science (2024 - 2028)
+College: V.S.B College of Engineering Technical Campus
+Focus:
   - Data Analytics & Executive Dashboards
   - Real-World Client Problem Case Studies
   - Machine Learning & Data Pipelines
-open_to: Internships & Entry-Level Data / AI Roles
+Open_to: Internships & Entry-Level Data / AI Roles
 ```
 
 <br/>
@@ -163,7 +163,7 @@ open_to: Internships & Entry-Level Data / AI Roles
 <!-- ==================== EXPERIENCE & CERTIFICATIONS ==================== -->
 <h2 align="center">🎓 Experience & Certifications</h2>
 
-- **Virtual Internships (Forage):** Data Analytics & Data Science — data cleaning, visualization, trend analysis, and ML fundamentals.
+- **Virtual Internships (KaashivInfoTech,CodeTechIT Solutions):** Data Analytics & Data Science — data cleaning, visualization, trend analysis, and ML fundamentals.
 - **Certifications:**
   - *Generative AI for All* — Infosys Springboard
   - *Data Structures and Algorithms using Python* — Infosys Springboard
