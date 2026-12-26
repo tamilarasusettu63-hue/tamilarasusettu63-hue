@@ -84,24 +84,24 @@ Open_to: Internships & Entry-Level Data / AI Roles
   <tr>
     <td>
       <a href="https://github.com/tamilarasusettu63-hue/Analyst-portfolio">
-        <img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=tamilarasusettu63-hue&repo=Analyst-portfolio&theme=dracula&bg_color=1E1F29&title_color=BD93F9&icon_color=FF79C6&hide_border=true" alt="Analyst-portfolio"/>
+        <img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=tamilarasusettu63-hue&repo=Analyst-portfolio&theme=dracula&bg_color=1E1F29&title_color=BD93F9&icon_color=FF79C6&hide_border=true&v=2" alt="Analyst-portfolio"/>
       </a>
     </td>
     <td>
       <a href="https://github.com/tamilarasusettu63-hue/Executive-dashboard">
-        <img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=tamilarasusettu63-hue&repo=Executive-dashboard&theme=dracula&bg_color=1E1F29&title_color=BD93F9&icon_color=FF79C6&hide_border=true" alt="Executive-dashboard"/>
+        <img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=tamilarasusettu63-hue&repo=Executive-dashboard&theme=dracula&bg_color=1E1F29&title_color=BD93F9&icon_color=FF79C6&hide_border=true&v=2" alt="Executive-dashboard"/>
       </a>
     </td>
   </tr>
   <tr>
     <td>
       <a href="https://github.com/tamilarasusettu63-hue/Churn-analysis">
-        <img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=tamilarasusettu63-hue&repo=Churn-analysis&theme=dracula&bg_color=1E1F29&title_color=BD93F9&icon_color=FF79C6&hide_border=true" alt="Churn-analysis"/>
+        <img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=tamilarasusettu63-hue&repo=Churn-analysis&theme=dracula&bg_color=1E1F29&title_color=BD93F9&icon_color=FF79C6&hide_border=true&v=2" alt="Churn-analysis"/>
       </a>
     </td>
     <td>
       <a href="https://github.com/tamilarasusettu63-hue/Data-pipeline-to-a-warehouse">
-        <img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=tamilarasusettu63-hue&repo=Data-pipeline-to-a-warehouse&theme=dracula&bg_color=1E1F29&title_color=BD93F9&icon_color=FF79C6&hide_border=true" alt="Data-pipeline-to-a-warehouse"/>
+        <img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=tamilarasusettu63-hue&repo=Data-pipeline-to-a-warehouse&theme=dracula&bg_color=1E1F29&title_color=BD93F9&icon_color=FF79C6&hide_border=true&v=2" alt="Data-pipeline-to-a-warehouse"/>
       </a>
     </td>
   </tr>
